@@ -6,7 +6,6 @@ Claude가 추천한 문제와 백준 문제집 [26020](https://www.acmicpc.net/w
 
 | 번호 | 제목 | 출처 | 상태 |
 |---|---|---|---|
-| [1000](https://www.acmicpc.net/problem/1000) | A+B | 문제집 26020 |  |
 | [1202](https://www.acmicpc.net/problem/1202) | 보석 도둑 | 문제집 26020 |  |
 | [1213](https://www.acmicpc.net/problem/1213) | 팰린드롬 만들기 | 문제집 26020 |  |
 | [1238](https://www.acmicpc.net/problem/1238) | 파티 | 추천: 최단 경로 |  |
@@ -33,10 +32,8 @@ Claude가 추천한 문제와 백준 문제집 [26020](https://www.acmicpc.net/w
 | [11657](https://www.acmicpc.net/problem/11657) | 타임머신 | 추천: 최단 경로 |  |
 | [13305](https://www.acmicpc.net/problem/13305) | 주유소 | 추천: 그리디/구현 |  |
 | [13549](https://www.acmicpc.net/problem/13549) | 숨바꼭질 3 | 추천: 최단 경로 |  |
-| [14502](https://www.acmicpc.net/problem/14502) | 연구소 | 다시 풀기 (12/01 풀이 안 보고 혼자) |  |
 | [14503](https://www.acmicpc.net/problem/14503) | 로봇 청소기 | 추천: 그리디/구현 |  |
 | [14891](https://www.acmicpc.net/problem/14891) | 톱니바퀴 | 추천: 그리디/구현 |  |
-| [15686](https://www.acmicpc.net/problem/15686) | 치킨 배달 | 문제집 26020 |  |
 | [18352](https://www.acmicpc.net/problem/18352) | 특정 거리의 도시 찾기 | 문제집 26020 |  |
 | [21921](https://www.acmicpc.net/problem/21921) | 블로그 | 문제집 26020 |  |
 | [24542](https://www.acmicpc.net/problem/24542) | 튜터-튜티 관계의 수 | 문제집 26020 |  |
