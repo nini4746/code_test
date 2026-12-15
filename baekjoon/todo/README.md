@@ -6,6 +6,7 @@ Claude가 추천한 문제와 백준 문제집 [26020](https://www.acmicpc.net/w
 
 | 번호 | 제목 | 출처 | 상태 |
 |---|---|---|---|
+| [1000](https://www.acmicpc.net/problem/1000) | A+B | 문제집 26020 |  |
 | [1202](https://www.acmicpc.net/problem/1202) | 보석 도둑 | 문제집 26020 |  |
 | [1213](https://www.acmicpc.net/problem/1213) | 팰린드롬 만들기 | 문제집 26020 |  |
 | [1238](https://www.acmicpc.net/problem/1238) | 파티 | 추천: 최단 경로 |  |
@@ -26,13 +27,11 @@ Claude가 추천한 문제와 백준 문제집 [26020](https://www.acmicpc.net/w
 | [2805](https://www.acmicpc.net/problem/2805) | 나무 자르기 | 추천: 나중에 |  |
 | [3020](https://www.acmicpc.net/problem/3020) | 개똥벌레 | 문제집 26020 |  |
 | [3190](https://www.acmicpc.net/problem/3190) | 뱀 | 추천: 그리디/구현 |  |
-| [7576](https://www.acmicpc.net/problem/7576) | 토마토 | 추천: 나중에 |  |
 | [9251](https://www.acmicpc.net/problem/9251) | LCS | 문제집 26020 |  |
 | [11404](https://www.acmicpc.net/problem/11404) | 플로이드 | 추천: 최단 경로 |  |
 | [11657](https://www.acmicpc.net/problem/11657) | 타임머신 | 추천: 최단 경로 |  |
 | [13305](https://www.acmicpc.net/problem/13305) | 주유소 | 추천: 그리디/구현 |  |
 | [13549](https://www.acmicpc.net/problem/13549) | 숨바꼭질 3 | 추천: 최단 경로 |  |
-| [14503](https://www.acmicpc.net/problem/14503) | 로봇 청소기 | 추천: 그리디/구현 |  |
 | [14891](https://www.acmicpc.net/problem/14891) | 톱니바퀴 | 추천: 그리디/구현 |  |
 | [18352](https://www.acmicpc.net/problem/18352) | 특정 거리의 도시 찾기 | 문제집 26020 |  |
 | [21921](https://www.acmicpc.net/problem/21921) | 블로그 | 문제집 26020 |  |
