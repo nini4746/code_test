@@ -24,7 +24,6 @@ Claude가 추천한 문제와 백준 문제집 [26020](https://www.acmicpc.net/w
 | [2003](https://www.acmicpc.net/problem/2003) | 수들의 합 2 | 문제집 26020 |  |
 | [2110](https://www.acmicpc.net/problem/2110) | 공유기 설치 | 문제집 26020 |  |
 | [2167](https://www.acmicpc.net/problem/2167) | 2차원 배열의 합 | 문제집 26020 |  |
-| [2512](https://www.acmicpc.net/problem/2512) | 예산 | 문제집 26020 |  |
 | [2805](https://www.acmicpc.net/problem/2805) | 나무 자르기 | 추천: 나중에 |  |
 | [3020](https://www.acmicpc.net/problem/3020) | 개똥벌레 | 문제집 26020 |  |
 | [3190](https://www.acmicpc.net/problem/3190) | 뱀 | 추천: 그리디/구현 |  |
