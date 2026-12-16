@@ -20,6 +20,7 @@ Claude가 추천한 문제와 백준 문제집 [26020](https://www.acmicpc.net/w
 | [1697](https://www.acmicpc.net/problem/1697) | 숨바꼭질 | 추천: 나중에 |  |
 | [1717](https://www.acmicpc.net/problem/1717) | 집합의 표현 | 추천: 나중에 |  |
 | [1753](https://www.acmicpc.net/problem/1753) | 최단경로 | 추천: 최단 경로 |  |
+| [1967](https://www.acmicpc.net/problem/1967) | 트리의 지름 | 문제집 26020 |  |
 | [2003](https://www.acmicpc.net/problem/2003) | 수들의 합 2 | 문제집 26020 |  |
 | [2110](https://www.acmicpc.net/problem/2110) | 공유기 설치 | 문제집 26020 |  |
 | [2167](https://www.acmicpc.net/problem/2167) | 2차원 배열의 합 | 문제집 26020 |  |
