@@ -12,6 +12,7 @@ Claude가 추천한 문제와 백준 문제집 [26020](https://www.acmicpc.net/w
 | [1238](https://www.acmicpc.net/problem/1238) | 파티 | 추천: 최단 경로 |  |
 | [1244](https://www.acmicpc.net/problem/1244) | 스위치 켜고 끄기 | 문제집 26020 |  |
 | [1253](https://www.acmicpc.net/problem/1253) | 좋다 | 문제집 26020 |  |
+| [1302](https://www.acmicpc.net/problem/1302) | 베스트셀러 | 문제집 26020 |  |
 | [1374](https://www.acmicpc.net/problem/1374) | 강의실 | 문제집 26020 |  |
 | [1417](https://www.acmicpc.net/problem/1417) | 국회의원 선거 | 문제집 26020 |  |
 | [1504](https://www.acmicpc.net/problem/1504) | 특정한 최단 경로 | 추천: 최단 경로 |  |
@@ -28,6 +29,7 @@ Claude가 추천한 문제와 백준 문제집 [26020](https://www.acmicpc.net/w
 | [3020](https://www.acmicpc.net/problem/3020) | 개똥벌레 | 문제집 26020 |  |
 | [3190](https://www.acmicpc.net/problem/3190) | 뱀 | 추천: 그리디/구현 |  |
 | [9251](https://www.acmicpc.net/problem/9251) | LCS | 문제집 26020 |  |
+| [9935](https://www.acmicpc.net/problem/9935) | 문자열 폭발 | 문제집 26020 |  |
 | [11404](https://www.acmicpc.net/problem/11404) | 플로이드 | 추천: 최단 경로 |  |
 | [11657](https://www.acmicpc.net/problem/11657) | 타임머신 | 추천: 최단 경로 |  |
 | [13305](https://www.acmicpc.net/problem/13305) | 주유소 | 추천: 그리디/구현 |  |
