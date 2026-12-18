@@ -7,6 +7,7 @@ Claude가 추천한 문제와 백준 문제집 [26020](https://www.acmicpc.net/w
 | 번호 | 제목 | 출처 | 상태 |
 |---|---|---|---|
 | [1000](https://www.acmicpc.net/problem/1000) | A+B | 문제집 26020 |  |
+| [1094](https://www.acmicpc.net/problem/1094) | 막대기 | 문제집 26020 |  |
 | [1202](https://www.acmicpc.net/problem/1202) | 보석 도둑 | 문제집 26020 |  |
 | [1213](https://www.acmicpc.net/problem/1213) | 팰린드롬 만들기 | 문제집 26020 |  |
 | [1244](https://www.acmicpc.net/problem/1244) | 스위치 켜고 끄기 | 문제집 26020 |  |
@@ -21,6 +22,7 @@ Claude가 추천한 문제와 백준 문제집 [26020](https://www.acmicpc.net/w
 | [1717](https://www.acmicpc.net/problem/1717) | 집합의 표현 | 추천: 나중에 |  |
 | [1967](https://www.acmicpc.net/problem/1967) | 트리의 지름 | 문제집 26020 |  |
 | [2003](https://www.acmicpc.net/problem/2003) | 수들의 합 2 | 문제집 26020 |  |
+| [2098](https://www.acmicpc.net/problem/2098) | 외판원 순회 | 문제집 26020 |  |
 | [2110](https://www.acmicpc.net/problem/2110) | 공유기 설치 | 문제집 26020 |  |
 | [2167](https://www.acmicpc.net/problem/2167) | 2차원 배열의 합 | 문제집 26020 |  |
 | [3020](https://www.acmicpc.net/problem/3020) | 개똥벌레 | 문제집 26020 |  |
