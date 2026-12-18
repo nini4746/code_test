@@ -9,7 +9,6 @@ Claude가 추천한 문제와 백준 문제집 [26020](https://www.acmicpc.net/w
 | [1000](https://www.acmicpc.net/problem/1000) | A+B | 문제집 26020 |  |
 | [1202](https://www.acmicpc.net/problem/1202) | 보석 도둑 | 문제집 26020 |  |
 | [1213](https://www.acmicpc.net/problem/1213) | 팰린드롬 만들기 | 문제집 26020 |  |
-| [1238](https://www.acmicpc.net/problem/1238) | 파티 | 추천: 최단 경로 |  |
 | [1244](https://www.acmicpc.net/problem/1244) | 스위치 켜고 끄기 | 문제집 26020 |  |
 | [1253](https://www.acmicpc.net/problem/1253) | 좋다 | 문제집 26020 |  |
 | [1302](https://www.acmicpc.net/problem/1302) | 베스트셀러 | 문제집 26020 |  |
