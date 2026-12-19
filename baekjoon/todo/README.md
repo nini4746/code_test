@@ -20,6 +20,7 @@ Claude가 추천한 문제와 백준 문제집 [26020](https://www.acmicpc.net/w
 | [1541](https://www.acmicpc.net/problem/1541) | 잃어버린 괄호 | 추천: 그리디/구현 |  |
 | [1697](https://www.acmicpc.net/problem/1697) | 숨바꼭질 | 추천: 나중에 |  |
 | [1717](https://www.acmicpc.net/problem/1717) | 집합의 표현 | 추천: 나중에 |  |
+| [1918](https://www.acmicpc.net/problem/1918) | 후위 표기식 | 문제집 26020 |  |
 | [1967](https://www.acmicpc.net/problem/1967) | 트리의 지름 | 문제집 26020 |  |
 | [2003](https://www.acmicpc.net/problem/2003) | 수들의 합 2 | 문제집 26020 |  |
 | [2098](https://www.acmicpc.net/problem/2098) | 외판원 순회 | 문제집 26020 |  |
