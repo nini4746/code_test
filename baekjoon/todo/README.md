@@ -20,6 +20,7 @@ Claude가 추천한 문제와 백준 문제집 [26020](https://www.acmicpc.net/w
 | [1541](https://www.acmicpc.net/problem/1541) | 잃어버린 괄호 | 추천: 그리디/구현 |  |
 | [1697](https://www.acmicpc.net/problem/1697) | 숨바꼭질 | 추천: 나중에 |  |
 | [1717](https://www.acmicpc.net/problem/1717) | 집합의 표현 | 추천: 나중에 |  |
+| [1759](https://www.acmicpc.net/problem/1759) | 암호 만들기 | 문제집 26020 |  |
 | [1918](https://www.acmicpc.net/problem/1918) | 후위 표기식 | 문제집 26020 |  |
 | [1967](https://www.acmicpc.net/problem/1967) | 트리의 지름 | 문제집 26020 |  |
 | [2003](https://www.acmicpc.net/problem/2003) | 수들의 합 2 | 문제집 26020 |  |
@@ -34,6 +35,7 @@ Claude가 추천한 문제와 백준 문제집 [26020](https://www.acmicpc.net/w
 | [11657](https://www.acmicpc.net/problem/11657) | 타임머신 | 추천: 최단 경로 |  |
 | [13305](https://www.acmicpc.net/problem/13305) | 주유소 | 추천: 그리디/구현 |  |
 | [13549](https://www.acmicpc.net/problem/13549) | 숨바꼭질 3 | 추천: 최단 경로 |  |
+| [14888](https://www.acmicpc.net/problem/14888) | 연산자 끼워넣기 | 문제집 26020 |  |
 | [14891](https://www.acmicpc.net/problem/14891) | 톱니바퀴 | 추천: 그리디/구현 |  |
 | [18352](https://www.acmicpc.net/problem/18352) | 특정 거리의 도시 찾기 | 문제집 26020 |  |
 | [21921](https://www.acmicpc.net/problem/21921) | 블로그 | 문제집 26020 |  |
