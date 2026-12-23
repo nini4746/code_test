@@ -28,6 +28,7 @@ Claude가 추천한 문제와 백준 문제집 [26020](https://www.acmicpc.net/w
 | [2110](https://www.acmicpc.net/problem/2110) | 공유기 설치 | 문제집 26020 |  |
 | [2167](https://www.acmicpc.net/problem/2167) | 2차원 배열의 합 | 문제집 26020 |  |
 | [2293](https://www.acmicpc.net/problem/2293) | 동전 1 | 문제집 26020 |  |
+| [2578](https://www.acmicpc.net/problem/2578) | 빙고 | 문제집 26020 |  |
 | [3020](https://www.acmicpc.net/problem/3020) | 개똥벌레 | 문제집 26020 |  |
 | [3190](https://www.acmicpc.net/problem/3190) | 뱀 | 추천: 그리디/구현 |  |
 | [9251](https://www.acmicpc.net/problem/9251) | LCS | 문제집 26020 |  |
