@@ -33,7 +33,9 @@ Claude가 추천한 문제와 백준 문제집 [26020](https://www.acmicpc.net/w
 | [3190](https://www.acmicpc.net/problem/3190) | 뱀 | 추천: 그리디/구현 |  |
 | [9251](https://www.acmicpc.net/problem/9251) | LCS | 문제집 26020 |  |
 | [9935](https://www.acmicpc.net/problem/9935) | 문자열 폭발 | 문제집 26020 |  |
+| [11000](https://www.acmicpc.net/problem/11000) | 강의실 배정 | 문제집 26020 |  |
 | [11404](https://www.acmicpc.net/problem/11404) | 플로이드 | 추천: 최단 경로 |  |
+| [11501](https://www.acmicpc.net/problem/11501) | 주식 | 문제집 26020 |  |
 | [11657](https://www.acmicpc.net/problem/11657) | 타임머신 | 추천: 최단 경로 |  |
 | [13305](https://www.acmicpc.net/problem/13305) | 주유소 | 추천: 그리디/구현 |  |
 | [13549](https://www.acmicpc.net/problem/13549) | 숨바꼭질 3 | 추천: 최단 경로 |  |
