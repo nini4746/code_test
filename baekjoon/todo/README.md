@@ -7,11 +7,13 @@ Claude가 추천한 문제와 백준 문제집 [26020](https://www.acmicpc.net/w
 | 번호 | 제목 | 출처 | 상태 |
 |---|---|---|---|
 | [1000](https://www.acmicpc.net/problem/1000) | A+B | 문제집 26020 |  |
+| [1072](https://www.acmicpc.net/problem/1072) | 게임 | 문제집 26020 |  |
 | [1094](https://www.acmicpc.net/problem/1094) | 막대기 | 문제집 26020 |  |
 | [1202](https://www.acmicpc.net/problem/1202) | 보석 도둑 | 문제집 26020 |  |
 | [1213](https://www.acmicpc.net/problem/1213) | 팰린드롬 만들기 | 문제집 26020 |  |
 | [1244](https://www.acmicpc.net/problem/1244) | 스위치 켜고 끄기 | 문제집 26020 |  |
 | [1253](https://www.acmicpc.net/problem/1253) | 좋다 | 문제집 26020 |  |
+| [1300](https://www.acmicpc.net/problem/1300) | K번째 수 | 문제집 26020 |  |
 | [1302](https://www.acmicpc.net/problem/1302) | 베스트셀러 | 문제집 26020 |  |
 | [1374](https://www.acmicpc.net/problem/1374) | 강의실 | 문제집 26020 |  |
 | [1417](https://www.acmicpc.net/problem/1417) | 국회의원 선거 | 문제집 26020 |  |
