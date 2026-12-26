@@ -39,6 +39,8 @@ Claude가 추천한 문제와 백준 문제집 [26020](https://www.acmicpc.net/w
 | [11404](https://www.acmicpc.net/problem/11404) | 플로이드 | 추천: 최단 경로 |  |
 | [11501](https://www.acmicpc.net/problem/11501) | 주식 | 문제집 26020 |  |
 | [11657](https://www.acmicpc.net/problem/11657) | 타임머신 | 추천: 최단 경로 |  |
+| [11728](https://www.acmicpc.net/problem/11728) | 배열 합치기 | 문제집 26020 |  |
+| [13144](https://www.acmicpc.net/problem/13144) | List of Unique Numbers | 문제집 26020 |  |
 | [13305](https://www.acmicpc.net/problem/13305) | 주유소 | 추천: 그리디/구현 |  |
 | [13549](https://www.acmicpc.net/problem/13549) | 숨바꼭질 3 | 추천: 최단 경로 |  |
 | [14888](https://www.acmicpc.net/problem/14888) | 연산자 끼워넣기 | 문제집 26020 |  |
